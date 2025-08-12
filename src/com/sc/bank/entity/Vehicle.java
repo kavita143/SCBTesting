@@ -5,7 +5,6 @@ public abstract class Vehicle {
     private String owner;
     private String registrationNo;
 
-    private String type;
 
     public String getOwner() {
         return owner;
