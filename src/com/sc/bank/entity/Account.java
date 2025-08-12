@@ -4,6 +4,7 @@ public abstract class Account {
 
     private String owner;
     private int accountNo;
+    private boolean flag;
 
     public String getOwner() {
         return owner;
